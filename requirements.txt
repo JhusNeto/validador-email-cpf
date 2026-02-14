@@ -1,0 +1,3 @@
+# dnspython para verificação MX: pip install dnspython
+# smtplib é stdlib
+pandas>=2.0.0
